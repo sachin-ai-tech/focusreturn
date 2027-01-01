@@ -1,0 +1,8 @@
+{
+  "editor_processes": ["Code.exe", "Cursor.exe", "WindowsTerminal.exe"],
+  "distraction_processes": ["chrome.exe", "Discord.exe", "Spotify.exe"],
+  "mode": "focus+minimize-distractions",
+  "cooldown_seconds": 20,
+  "only_when_editor_not_foreground": true,
+  "protected_processes": []
+}
