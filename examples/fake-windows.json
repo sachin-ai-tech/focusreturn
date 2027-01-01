@@ -1,0 +1,6 @@
+[
+  {"hwnd": 101, "title": "main.py - myproject - Visual Studio Code", "process_name": "Code.exe"},
+  {"hwnd": 102, "title": "YouTube - Google Chrome", "process_name": "chrome.exe", "is_foreground": true},
+  {"hwnd": 103, "title": "Discord", "process_name": "Discord.exe"},
+  {"hwnd": 104, "title": "Windows Security", "process_name": "consent.exe"}
+]
